@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="DIILKA — Lead Threat Intelligence Specialist & AI Systems Builder" />
+  <img src="./assets/hero.svg" width="100%" alt="DIILKA — Senior Threat Intelligence Specialist & Autonomous AI Tooling" />
 </p>
 
 <table align="center" width="100%">
   <tr>
     <td width="58%" valign="top">
-      <img src="./assets/terminal.svg" width="100%" alt="diilka@ops terminal" />
+      <img src="./assets/terminal.svg" width="100%" alt="diilka@ops — zsh" />
     </td>
     <td width="42%" valign="top">
       <a href="https://github.com/diilka/PerKilo">
@@ -15,10 +15,13 @@
   </tr>
 </table>
 
-<p align="center">
-  <img src="./assets/stack.svg" width="100%" alt="Core Arsenal: Threat Intelligence & AI Engineering" />
-</p>
-
-<p align="center">
-  <img src="./assets/telemetry.svg" width="100%" alt="Telemetry Status" />
-</p>
+<table align="center" width="100%">
+  <tr>
+    <td width="40%" valign="top">
+      <img src="./assets/osint-stack.svg" width="100%" alt="OSINT & Automation Stack" />
+    </td>
+    <td width="60%" valign="top">
+      <img src="./assets/activity.svg" width="100%" alt="Contribution Activity" />
+    </td>
+  </tr>
+</table>

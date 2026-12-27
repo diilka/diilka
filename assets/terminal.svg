@@ -1,17 +1,28 @@
-<svg viewBox="0 0 520 270" width="520" height="270" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="diilka terminal profile">
+<svg viewBox="0 0 520 270" width="520" height="270" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="diilka@ops zsh telemetry">
+  <defs>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d131d"/>
+      <stop offset="100%" stop-color="#111824"/>
+    </linearGradient>
+    <linearGradient id="termBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.14"/>
+    </linearGradient>
+  </defs>
+
   <style>
-    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 12.5px; }
-    .line { opacity: 0; animation: fadeIn 0.4s ease-out forwards; }
-    .l1 { animation-delay: 0.15s; }
-    .l2 { animation-delay: 0.45s; }
-    .l3 { animation-delay: 0.75s; }
-    .l4 { animation-delay: 1.05s; }
-    .l5 { animation-delay: 1.35s; }
-    .l6 { animation-delay: 1.65s; }
-    .l7 { animation-delay: 1.95s; }
-    .l8 { animation-delay: 2.25s; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 12px; font-variant-numeric: tabular-nums; }
+    .line { opacity: 0; animation: fadeIn 0.35s ease-out forwards; }
+    .l1 { animation-delay: 0.1s; }
+    .l2 { animation-delay: 0.35s; }
+    .l3 { animation-delay: 0.6s; }
+    .l4 { animation-delay: 0.85s; }
+    .l5 { animation-delay: 1.1s; }
+    .l6 { animation-delay: 1.35s; }
+    .l7 { animation-delay: 1.6s; }
+    .l8 { animation-delay: 1.85s; }
     .cursor { animation: blink 1.1s step-end infinite; }
-    @keyframes fadeIn { from { opacity: 0; transform: translateY(3px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(2px); } to { opacity: 1; transform: translateY(0); } }
     @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
     @media (prefers-reduced-motion: reduce) {
       .line { opacity: 1 !important; animation: none !important; }
@@ -19,51 +30,49 @@
     }
   </style>
 
-  <!-- Card frame -->
-  <rect x="0.75" y="0.75" width="518.5" height="268.5" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+  <rect x="0.75" y="0.75" width="518.5" height="268.5" rx="14" fill="url(#termBg)" stroke="url(#termBorder)" stroke-width="1.5"/>
+  <rect x="1" y="1" width="518" height="36" rx="14" fill="#ffffff" fill-opacity="0.03"/>
+  <line x1="1" y1="37" x2="519" y2="37" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
 
-  <!-- Top bar -->
-  <line x1="1" y1="38" x2="519" y2="38" stroke="#21262d" stroke-width="1"/>
   <circle cx="22" cy="19" r="5.5" fill="#ff5f56"/>
   <circle cx="40" cy="19" r="5.5" fill="#ffbd2e"/>
   <circle cx="58" cy="19" r="5.5" fill="#27c93f"/>
-  <text x="80" y="23" fill="#8b949e" class="mono">diilka@ops — zsh</text>
+  <text x="82" y="23" fill="#94a3b8" class="mono">diilka@ops — zsh</text>
 
-  <!-- Terminal Lines -->
   <g class="mono">
     <g class="line l1">
-      <text x="20" y="68" fill="#34d399">❯</text>
-      <text x="36" y="68" fill="#79c0ff">whoami</text>
+      <text x="20" y="66" fill="#34d399">&gt;</text>
+      <text x="34" y="66" fill="#7dd3fc">whoami</text>
     </g>
     <g class="line l2">
-      <text x="36" y="90" fill="#e6edf3">Principal / Lead Specialist in Threat Intelligence (TI)</text>
+      <text x="34" y="88" fill="#f1f5f9">Senior Threat Intelligence Specialist · Moscow / Remote</text>
     </g>
 
     <g class="line l3">
-      <text x="20" y="120" fill="#34d399">❯</text>
-      <text x="36" y="120" fill="#79c0ff">cat</text>
-      <text x="64" y="120" fill="#c9d1d9">current_focus.yml</text>
+      <text x="20" y="118" fill="#34d399">&gt;</text>
+      <text x="34" y="118" fill="#7dd3fc">cat</text>
+      <text x="62" y="118" fill="#cbd5e1">current_focus.yml</text>
     </g>
     <g class="line l4">
-      <text x="36" y="144" fill="#d2a8ff">security:</text>
-      <text x="112" y="144" fill="#c9d1d9">IOC enrichment, KATA / TIP pipelines, hunting</text>
+      <text x="34" y="142" fill="#c4b5fd">security:</text>
+      <text x="108" y="142" fill="#e2e8f0">IOC enrichment, KATA / TIP, rtk-ddos-radar</text>
     </g>
     <g class="line l5">
-      <text x="36" y="166" fill="#d2a8ff">ai_build:</text>
-      <text x="112" y="166" fill="#c9d1d9">PerKilo (macOS Electron AI Coding Workbench)</text>
+      <text x="34" y="164" fill="#c4b5fd">ai_build:</text>
+      <text x="108" y="164" fill="#e2e8f0">PerKilo (macOS Electron AI Coding Workbench)</text>
     </g>
     <g class="line l6">
-      <text x="36" y="188" fill="#d2a8ff">systems:</text>
-      <text x="112" y="188" fill="#c9d1d9">MCP servers, file brokers, multi-agent flows</text>
+      <text x="34" y="186" fill="#c4b5fd">systems:</text>
+      <text x="108" y="186" fill="#e2e8f0">MCP servers, file brokers, multi-agent flows</text>
     </g>
     <g class="line l7">
-      <text x="36" y="210" fill="#d2a8ff">mindset:</text>
-      <text x="112" y="210" fill="#7ee787">Security-first · High-signal · Zero bloat</text>
+      <text x="34" y="208" fill="#c4b5fd">mindset:</text>
+      <text x="108" y="208" fill="#6ee7b7">Security-first · High-signal · Zero bloat</text>
     </g>
 
     <g class="line l8">
-      <text x="20" y="242" fill="#34d399">❯</text>
-      <rect x="36" y="230" width="8" height="14" rx="1.5" fill="#38bdf8" class="cursor"/>
+      <text x="20" y="240" fill="#34d399">&gt;</text>
+      <rect x="34" y="228" width="8" height="14" rx="1.5" fill="#38bdf8" class="cursor"/>
     </g>
   </g>
 </svg>
