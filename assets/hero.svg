@@ -1,0 +1,86 @@
+<svg viewBox="0 0 900 200" width="900" height="200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="DIILKA — Lead Threat Intelligence Specialist &amp; AI Systems Builder">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="55%" stop-color="#0f1724"/>
+      <stop offset="100%" stop-color="#091521"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <linearGradient id="scanGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#1e293b" stroke-width="0.7"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect width="900" height="200" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base -->
+    <rect width="900" height="200" fill="url(#bg)"/>
+    <rect width="900" height="200" fill="url(#grid)" opacity="0.65"/>
+
+    <!-- Subtle vertical scan sweep -->
+    <rect x="0" y="-60" width="900" height="60" fill="url(#scanGrad)">
+      <animate attributeName="y" values="-60;220" dur="7s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Radar / Telemetry graphic on the right -->
+    <g transform="translate(785, 100)">
+      <circle r="86" fill="#38bdf8" opacity="0.04">
+        <animate attributeName="r" values="78;94;78" dur="5s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="68" fill="none" stroke="#38bdf8" stroke-width="0.8" stroke-opacity="0.22"/>
+      <circle r="48" fill="none" stroke="#34d399" stroke-width="1" stroke-dasharray="6 6" stroke-opacity="0.45">
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="18s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="28" fill="none" stroke="#818cf8" stroke-width="1" stroke-dasharray="3 5" stroke-opacity="0.5">
+        <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="12s" repeatCount="indefinite"/>
+      </circle>
+      <line x1="0" y1="0" x2="0" y2="-68" stroke="#34d399" stroke-width="1.2" stroke-opacity="0.55">
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="6s" repeatCount="indefinite"/>
+      </line>
+      <circle cx="24" cy="-18" r="3" fill="#34d399">
+        <animate attributeName="opacity" values="1;0.2;1" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="-32" cy="22" r="2.5" fill="#38bdf8">
+        <animate attributeName="opacity" values="0.2;1;0.2" dur="2.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="0" cy="0" r="3.5" fill="#e6edf3"/>
+    </g>
+
+    <!-- Status line -->
+    <circle cx="44" cy="42" r="4.5" fill="#34d399">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="58" y="46" fill="#8b949e" class="mono" font-size="12" letter-spacing="2">ONLINE // THREAT INTEL × AI SYSTEMS</text>
+
+    <!-- Main Title -->
+    <text x="40" y="106" fill="url(#titleGrad)" class="sans" font-size="48" font-weight="800" letter-spacing="-1">DIILKA</text>
+
+    <!-- Subtitle -->
+    <text x="42" y="138" fill="#e6edf3" class="sans" font-size="16" font-weight="500">Lead Threat Intelligence Specialist · Building Autonomous AI Workbenches</text>
+
+    <!-- Capability Strip -->
+    <text x="42" y="166" fill="#7ee787" class="mono" font-size="12.5">IOC Pipelines  ·  KATA / TIP Automation  ·  Electron &amp; MCP Orchestration</text>
+
+    <!-- Outer Border -->
+    <rect x="0.75" y="0.75" width="898.5" height="198.5" rx="13.5" fill="none" stroke="#30363d" stroke-width="1.5"/>
+  </g>
+</svg>
