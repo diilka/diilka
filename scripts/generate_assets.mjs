@@ -211,7 +211,7 @@ function buildTerminalSvg() {
     </g>
     <g class="line l4">
       <text x="34" y="142" fill="#c4b5fd">security:</text>
-      <text x="108" y="142" fill="#e2e8f0">IOC enrichment, KATA / TIP, rtk-ddos-radar</text>
+      <text x="108" y="142" fill="#e2e8f0">IOC enrichment, KATA / TIP, OSINT telemetry</text>
     </g>
     <g class="line l5">
       <text x="34" y="164" fill="#c4b5fd">ai_build:</text>
@@ -219,7 +219,7 @@ function buildTerminalSvg() {
     </g>
     <g class="line l6">
       <text x="34" y="186" fill="#c4b5fd">systems:</text>
-      <text x="108" y="186" fill="#e2e8f0">MCP servers, file brokers, multi-agent flows</text>
+      <text x="108" y="186" fill="#e2e8f0">MCP servers, local LLMs, multi-agent flows</text>
     </g>
     <g class="line l7">
       <text x="34" y="208" fill="#c4b5fd">mindset:</text>
@@ -324,20 +324,23 @@ function buildOsintStackSvg() {
     <rect x="20" y="44" width="66" height="23" rx="11.5" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.15"/>
     <text x="33" y="59" fill="#e2e8f0">Python</text>
 
-    <rect x="93" y="44" width="48" height="23" rx="11.5" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.15"/>
-    <text x="107" y="59" fill="#e2e8f0">n8n</text>
+    <rect x="93" y="44" width="70" height="23" rx="11.5" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.15"/>
+    <text x="105" y="59" fill="#e2e8f0">FastAPI</text>
 
-    <rect x="148" y="44" width="90" height="23" rx="11.5" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.15"/>
-    <text x="160" y="59" fill="#7dd3fc">ClickHouse</text>
+    <rect x="170" y="44" width="90" height="23" rx="11.5" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.15"/>
+    <text x="182" y="59" fill="#7dd3fc">ClickHouse</text>
 
-    <rect x="245" y="44" width="94" height="23" rx="11.5" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.15"/>
-    <text x="258" y="59" fill="#e2e8f0">PostgreSQL</text>
+    <rect x="267" y="44" width="74" height="23" rx="11.5" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.15"/>
+    <text x="279" y="59" fill="#e2e8f0">Postgres</text>
 
     <rect x="20" y="74" width="48" height="23" rx="11.5" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.15"/>
     <text x="34" y="89" fill="#6ee7b7">MCP</text>
 
-    <rect x="75" y="74" width="118" height="23" rx="11.5" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.15"/>
-    <text x="87" y="89" fill="#e2e8f0">Threat Hunting</text>
+    <rect x="75" y="74" width="92" height="23" rx="11.5" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.15"/>
+    <text x="87" y="89" fill="#c4b5fd">Local LLMs</text>
+
+    <rect x="174" y="74" width="118" height="23" rx="11.5" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.15"/>
+    <text x="186" y="89" fill="#e2e8f0">Threat Hunting</text>
   </g>
 
   <!-- Pipeline diagram -->
@@ -366,7 +369,7 @@ function buildOsintStackSvg() {
 
   <!-- Center orchestrator -->
   <rect x="144" y="146" width="74" height="32" rx="8" fill="#131e30" stroke="#34d399" stroke-opacity="0.55"/>
-  <text x="155" y="166" fill="#6ee7b7" class="mono" font-size="10.5" font-weight="700">n8n·MCP</text>
+  <text x="155" y="166" fill="#6ee7b7" class="mono" font-size="10.5" font-weight="700">Py · MCP</text>
 
   <!-- Right sink nodes -->
   <rect x="262" y="124" width="78" height="28" rx="7" fill="#090d14" stroke="#34d399" stroke-opacity="0.4"/>

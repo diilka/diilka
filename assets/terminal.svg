@@ -55,7 +55,7 @@
     </g>
     <g class="line l4">
       <text x="34" y="142" fill="#c4b5fd">security:</text>
-      <text x="108" y="142" fill="#e2e8f0">IOC enrichment, KATA / TIP, rtk-ddos-radar</text>
+      <text x="108" y="142" fill="#e2e8f0">IOC enrichment, KATA / TIP, OSINT telemetry</text>
     </g>
     <g class="line l5">
       <text x="34" y="164" fill="#c4b5fd">ai_build:</text>
@@ -63,7 +63,7 @@
     </g>
     <g class="line l6">
       <text x="34" y="186" fill="#c4b5fd">systems:</text>
-      <text x="108" y="186" fill="#e2e8f0">MCP servers, file brokers, multi-agent flows</text>
+      <text x="108" y="186" fill="#e2e8f0">MCP servers, local LLMs, multi-agent flows</text>
     </g>
     <g class="line l7">
       <text x="34" y="208" fill="#c4b5fd">mindset:</text>
