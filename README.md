@@ -1,22 +1,41 @@
 <p align="center">
   <picture>
-    <source media="(max-width: 760px)" srcset="./assets/hero-small.svg">
-    <img width="100%" src="./assets/hero.svg?v=3" alt="DIILKA — Lead Threat Intelligence Specialist building autonomous AI workbenches">
+    <source media="(max-width: 760px)" srcset="./assets/hero-small.svg?v=4">
+    <img width="100%" src="./assets/hero.svg?v=4" alt="DIILKA — Lead Threat Intelligence Specialist · Autonomous AI workbenches">
   </picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/diilka/PerKilo">
-    <picture>
-      <source media="(max-width: 760px)" srcset="./assets/workbench-small.svg">
-      <img width="100%" src="./assets/workbench.svg" alt="Moscow / Remote · IOC enrichment, OSINT and DDoS telemetry · Open PerKilo, an isolated AI coding workbench for macOS">
-    </picture>
-  </a>
+  <picture>
+    <source media="(max-width: 760px)" srcset="./assets/console-small.svg?v=4">
+    <img width="100%" src="./assets/console.svg?v=4" alt="Moscow / Remote · IOC enrichment, KATA / TIP, OSINT and DDoS telemetry. Illustrative signal map.">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://github.com/diilka/PerKilo"><picture>
+    <source media="(max-width: 760px)" srcset="./assets/project-small.svg?v=4">
+    <img width="100%" src="./assets/project.svg?v=4" alt="Open PerKilo — isolated macOS AI coding workbench · Work in progress">
+  </picture></a>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(max-width: 760px)" srcset="./assets/systems-small.svg">
-    <img width="100%" src="./assets/systems.svg" alt="Collect, filter, enrich and sync indicators with Python, FastAPI, ClickHouse, Postgres, MCP and KATA / TIP. Signal flow illustration.">
+    <source media="(max-width: 760px)" srcset="./assets/stack-small.svg?v=4">
+    <img width="100%" src="./assets/stack.svg?v=4" alt="Python, FastAPI, ClickHouse, PostgreSQL, Electron and MCP">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 760px)" srcset="./assets/stats-small.svg?v=4">
+    <img width="100%" src="./assets/stats.svg?v=4" alt="GitHub contributions and commits over the last year · Language share in PerKilo">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 760px)" srcset="./assets/signature-small.svg?v=4">
+    <img width="100%" src="./assets/signature.svg?v=4" alt="DIILKA · Moscow / UTC+3">
   </picture>
 </p>
