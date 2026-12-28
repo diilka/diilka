@@ -1,27 +1,22 @@
 <p align="center">
-  <img src="./assets/hero.svg?v=2" width="100%" alt="DIILKA — Senior Threat Intelligence Specialist & Autonomous AI Tooling" />
+  <picture>
+    <source media="(max-width: 760px)" srcset="./assets/hero-small.svg">
+    <img width="100%" src="./assets/hero.svg?v=3" alt="DIILKA — Lead Threat Intelligence Specialist building autonomous AI workbenches">
+  </picture>
 </p>
 
-<table align="center" width="100%">
-  <tr>
-    <td width="58%" valign="top">
-      <img src="./assets/terminal.svg?v=2" width="100%" alt="diilka@ops — zsh" />
-    </td>
-    <td width="42%" valign="top">
-      <a href="https://github.com/diilka/PerKilo">
-        <img src="./assets/flagship.svg?v=2" width="100%" alt="Flagship Build: PerKilo" />
-      </a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/diilka/PerKilo">
+    <picture>
+      <source media="(max-width: 760px)" srcset="./assets/workbench-small.svg">
+      <img width="100%" src="./assets/workbench.svg" alt="Moscow / Remote · IOC enrichment, OSINT and DDoS telemetry · Open PerKilo, an isolated AI coding workbench for macOS">
+    </picture>
+  </a>
+</p>
 
-<table align="center" width="100%">
-  <tr>
-    <td width="40%" valign="top">
-      <img src="./assets/osint-stack.svg?v=2" width="100%" alt="OSINT & Automation Stack" />
-    </td>
-    <td width="60%" valign="top">
-      <img src="./assets/activity.svg?v=2" width="100%" alt="Contribution Activity" />
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <picture>
+    <source media="(max-width: 760px)" srcset="./assets/systems-small.svg">
+    <img width="100%" src="./assets/systems.svg" alt="Collect, filter, enrich and sync indicators with Python, FastAPI, ClickHouse, Postgres, MCP and KATA / TIP. Signal flow illustration.">
+  </picture>
+</p>
